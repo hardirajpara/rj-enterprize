@@ -1,0 +1,6 @@
+{
+  "name": "RJ Enterprise — Patanjali Wholesale & Distribution",
+  "description": "B2B wholesale distribution portal supplying authentic Patanjali products to grocery stores, supermarkets, medical stores, and local retailers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

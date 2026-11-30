@@ -1,0 +1,419 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retailer Account — RJ Enterprise</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="99025d4d1c9d79e3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#17365D',
+        'primary-blue': '#24558A',
+        'deep-maroon': '#701F36',
+        'accent-maroon': '#8C3049',
+        'light-grey': '#F5F6F8',
+        'soft-cream': '#FAF8F4',
+        'dark-text': '#252525',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#17365D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#24558A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#701F36',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFECEE',
+        'light-on-secondary-container': '#701F36',
+        'light-tertiary': '#8C3049',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F6F8',
+        'light-on-background': '#252525',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E1E2E4',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF8F4',
+        'light-surface-container': '#F5F6F8',
+        'light-surface-container-high': '#EDEEF0',
+        'light-surface-container-highest': '#E1E2E4',
+        'light-on-surface': '#252525',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#D1D5DB',
+        'light-inverse-surface': '#17365D',
+        'light-inverse-on-surface': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+<div class="min-h-screen flex flex-col">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-deep-navy text-light-on-primary py-2 px-gutter-md lg:px-page-margin">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <p class="font-body text-body-sm text-light-on-primary">B2B Wholesale Supply for Retailers, Supermarkets &amp; Medical Stores</p>
+      <div class="flex items-center gap-gutter-lg">
+        <span class="inline-flex items-center gap-1.5 font-body text-body-sm text-light-on-primary tabular-nums">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">call</span>
+          +91 98250 12345
+        </span>
+        <span class="hidden sm:inline-flex items-center gap-1.5 font-body text-body-sm text-light-on-primary">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+          orders@rjenterprise.in
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="bg-light-surface border-b border-light-outline-variant sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+        <div class="w-10 h-10 rounded bg-deep-navy flex items-center justify-center text-light-on-primary font-headline text-headline-sm">RJ</div>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-deep-navy leading-tight">RJ Enterprise</span>
+          <span class="font-label text-label-md text-light-on-surface-variant tracking-wide">Patanjali Wholesale Distribution</span>
+        </div>
+      </a>
+
+      <form action="../products/Products.html" method="get" class="flex-1 max-w-md hidden md:flex items-center">
+        <div class="relative w-full flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined text-light-outline absolute left-3 text-title-md">search</span>
+          <input type="search" name="q" placeholder="Search Patanjali products..." class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container pl-10 pr-4 py-2 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:bg-light-surface focus:ring-1 focus:ring-light-primary">
+        </div>
+      </form>
+
+      <div class="flex items-center gap-3">
+        <a href="../retailer-account/RetailerAccount.html" class="inline-flex items-center gap-1.5 px-3 py-2 rounded border border-light-primary bg-light-surface-container text-light-primary font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">person</span>
+          <span class="hidden sm:inline">My Account</span>
+        </a>
+        <a href="../cart-bulk-order/CartBulkOrder.html" aria-label="Shopping Cart with 4 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface hover:bg-light-surface-container text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_cart</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-[20px] h-5 px-1 rounded-full bg-light-secondary text-light-on-secondary">
+            <span data-design-text-token="label-md" class="text-label-md font-label tabular-nums">4</span>
+          </span>
+        </a>
+        <a href="../cart-bulk-order/CartBulkOrder.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 bg-light-secondary hover:bg-accent-maroon text-light-on-secondary px-4 py-2.5 rounded font-label transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="text-label-lg font-label">Place Bulk Order</span>
+        </a>
+      </div>
+    </div>
+
+    <nav aria-label="Primary" class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex items-center gap-gutter-lg overflow-x-auto">
+        <a href="../home/Home.html" class="py-3 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent whitespace-nowrap transition-colors duration-state-change">Home</a>
+        <a href="../about-us/AboutUs.html" class="py-3 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent whitespace-nowrap transition-colors duration-state-change">About Us</a>
+        <a href="../products/Products.html" class="py-3 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent whitespace-nowrap transition-colors duration-state-change">Products</a>
+        <a href="../home/Home.html#categories" class="py-3 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent whitespace-nowrap transition-colors duration-state-change">Categories</a>
+        <a href="../contact-us/ContactUs.html" class="py-3 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent whitespace-nowrap transition-colors duration-state-change">Contact Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-page-margin py-gutter-xl">
+
+    <div class="mb-gutter-xl">
+      <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-deep-navy">Retailer Account Portal</h1>
+      <p class="font-body text-body-md text-light-on-surface-variant mt-1">Sign in with your registered mobile number or register your retail business for faster bulk ordering.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left: Login / OTP / Registration Card -->
+      <section class="lg:col-span-7 bg-light-surface border border-light-outline-variant rounded-md overflow-hidden">
+        <!-- Tabs -->
+        <div class="grid grid-cols-2 border-b border-light-outline-variant bg-light-surface-container">
+          <button id="tab-login" type="button" class="py-3.5 px-4 font-label text-label-lg text-light-secondary border-b-2 border-light-secondary bg-light-surface">
+            Retailer Login (OTP)
+          </button>
+          <button id="tab-register" type="button" class="py-3.5 px-4 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent">
+            New Retailer Registration
+          </button>
+        </div>
+
+        <!-- Login + OTP Panel -->
+        <div id="panel-login" class="p-6 lg:p-8 flex flex-col gap-6">
+          <div>
+            <h2 class="font-headline text-headline-sm text-deep-navy">Sign in with Mobile Number</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Enter your 10-digit registered mobile number to receive a one-time verification code.</p>
+          </div>
+
+          <form id="otp-request-form" class="flex flex-col gap-4 max-w-md">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Registered Mobile Number *</span>
+              <div class="flex items-center">
+                <span class="px-3 py-2 bg-light-surface-container border border-r-0 border-light-outline-variant rounded-l-sm font-body text-body-md text-light-on-surface-variant">+91</span>
+                <input type="tel" required value="9825012345" placeholder="98XXX XXXXX" class="w-full rounded-r-sm border border-light-outline-variant bg-light-surface px-3 py-2 text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+            </label>
+            <button type="submit" class="self-start inline-flex items-center gap-2 bg-light-primary hover:bg-primary-blue text-light-on-primary px-5 py-2.5 rounded font-label text-label-lg transition-colors duration-state-change">
+              Send OTP
+            </button>
+          </form>
+
+          <!-- OTP Verification UI -->
+          <div class="pt-6 border-t border-light-outline-variant flex flex-col gap-4 max-w-md">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-deep-navy">Enter 6-Digit OTP</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Sent to +91 98250 12345</span>
+            </div>
+            <div class="grid grid-cols-6 gap-2">
+              <input type="text" maxlength="1" value="4" aria-label="OTP digit 1" class="text-center rounded-sm border border-light-outline-variant py-2.5 font-headline text-headline-sm tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <input type="text" maxlength="1" value="8" aria-label="OTP digit 2" class="text-center rounded-sm border border-light-outline-variant py-2.5 font-headline text-headline-sm tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <input type="text" maxlength="1" value="2" aria-label="OTP digit 3" class="text-center rounded-sm border border-light-outline-variant py-2.5 font-headline text-headline-sm tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <input type="text" maxlength="1" value="9" aria-label="OTP digit 4" class="text-center rounded-sm border border-light-outline-variant py-2.5 font-headline text-headline-sm tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <input type="text" maxlength="1" value="1" aria-label="OTP digit 5" class="text-center rounded-sm border border-light-outline-variant py-2.5 font-headline text-headline-sm tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <input type="text" maxlength="1" value="5" aria-label="OTP digit 6" class="text-center rounded-sm border border-light-outline-variant py-2.5 font-headline text-headline-sm tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+            <div class="flex items-center gap-3">
+              <button type="button" id="verify-otp-btn" class="inline-flex items-center gap-2 bg-light-secondary hover:bg-accent-maroon text-light-on-secondary px-5 py-2.5 rounded font-label text-label-lg transition-colors duration-state-change">
+                Verify &amp; Sign In
+              </button>
+              <button type="button" class="font-label text-label-md text-light-primary hover:underline">Resend OTP</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- New Retailer Registration Panel -->
+        <div id="panel-register" class="hidden p-6 lg:p-8">
+          <h2 class="font-headline text-headline-sm text-deep-navy mb-1">New Retailer Registration</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant mb-6">Register your store to access wholesale ordering with RJ Enterprise.</p>
+
+          <form class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Shop / Business Name *</span>
+              <input type="text" required placeholder="e.g., Patel Provision Store" class="rounded-sm border border-light-outline-variant px-3 py-2 text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Owner Full Name *</span>
+              <input type="text" required placeholder="e.g., Ramesh Patel" class="rounded-sm border border-light-outline-variant px-3 py-2 text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Mobile Number *</span>
+              <input type="tel" required placeholder="+91 98XXX XXXXX" class="rounded-sm border border-light-outline-variant px-3 py-2 text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Store Category *</span>
+              <select class="rounded-sm border border-light-outline-variant px-3 py-2 text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option>Grocery / General Store</option>
+                <option>Supermarket</option>
+                <option>Medical / Ayurvedic Store</option>
+                <option>Cosmetic &amp; Personal Care Shop</option>
+                <option>Reseller / Wholesale Buyer</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1.5 sm:col-span-2">
+              <span class="font-label text-label-md text-light-on-surface">GST Number (optional)</span>
+              <input type="text" placeholder="24AABCR1234F1Z5" class="rounded-sm border border-light-outline-variant px-3 py-2 font-mono text-mono-md uppercase focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5 sm:col-span-2">
+              <span class="font-label text-label-md text-light-on-surface">Business Address &amp; City *</span>
+              <input type="text" required placeholder="Shop address, city, and pincode" class="rounded-sm border border-light-outline-variant px-3 py-2 text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <div class="sm:col-span-2 pt-2">
+              <button type="submit" class="inline-flex items-center gap-2 bg-light-secondary hover:bg-accent-maroon text-light-on-secondary px-6 py-2.5 rounded font-label text-label-lg transition-colors duration-state-change">
+                Create Retailer Account
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Right: Retailer Business Information Preview -->
+      <aside class="lg:col-span-5 bg-light-surface border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+        <div class="flex items-center justify-between pb-3 border-b border-light-outline-variant">
+          <h2 class="font-headline text-headline-sm text-deep-navy">Retailer Business Profile</h2>
+          <span class="font-label text-label-md text-on-success-container bg-success-container px-2.5 py-0.5 rounded-sm">Verified Buyer</span>
+        </div>
+
+        <div class="flex flex-col gap-3 font-body text-body-md">
+          <div>
+            <span class="font-label text-label-md text-light-on-surface-variant block">Retailer / Shop Name</span>
+            <span class="font-headline text-title-md text-light-on-surface">Sharma General &amp; Kirana Store</span>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-light-on-surface-variant block">Owner &amp; Contact</span>
+            <span class="text-light-on-surface">Rajesh Sharma • +91 98250 12345</span>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-light-on-surface-variant block">GSTIN</span>
+            <span class="font-mono text-mono-md text-light-on-surface">24AABCS9821K1Z8</span>
+          </div>
+          <div>
+            <span class="font-label text-label-md text-light-on-surface-variant block">Registered Delivery Address</span>
+            <span class="text-light-on-surface">Shop 14, Sardar Patel Market, Navrangpura, Ahmedabad 380009</span>
+          </div>
+        </div>
+
+        <div class="pt-4 border-t border-light-outline-variant flex flex-col gap-2">
+          <a href="../cart-bulk-order/CartBulkOrder.html" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary hover:bg-primary-blue text-light-on-primary px-4 py-2.5 rounded font-label text-label-lg transition-colors duration-state-change">
+            Go to Bulk Order Cart
+          </a>
+        </div>
+      </aside>
+
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-deep-navy text-light-on-primary pt-section pb-gutter-xl">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-primary-blue">
+      <div class="flex flex-col gap-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded bg-light-surface text-deep-navy flex items-center justify-center font-headline text-title-md">RJ</div>
+          <span class="font-headline text-headline-sm text-light-on-primary">RJ Enterprise</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-primary">
+          Wholesale distribution partner supplying authentic Patanjali products to grocery stores, supermarkets, medical stores, and local retailers.
+        </p>
+        <a href="../contact-us/ContactUs.html" class="self-start inline-flex items-center gap-2 bg-light-secondary hover:bg-accent-maroon text-light-on-secondary px-4 py-2 rounded font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat</span>
+          WhatsApp Contact
+        </a>
+      </div>
+      <div>
+        <h3 class="font-headline text-title-md text-light-on-primary mb-3">Quick Links</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-sm">
+          <li><a href="../home/Home.html" class="hover:underline">Home</a></li>
+          <li><a href="../about-us/AboutUs.html" class="hover:underline">About Us</a></li>
+          <li><a href="../products/Products.html" class="hover:underline">Products Catalog</a></li>
+          <li><a href="../cart-bulk-order/CartBulkOrder.html" class="hover:underline">Shopping Cart &amp; Bulk Order</a></li>
+          <li><a href="../retailer-account/RetailerAccount.html" class="hover:underline">Retailer Account</a></li>
+          <li><a href="../contact-us/ContactUs.html" class="hover:underline">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-headline text-title-md text-light-on-primary mb-3">Product Categories</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-sm">
+          <li><a href="../products/Products.html?category=food" class="hover:underline">Food &amp; Grocery</a></li>
+          <li><a href="../products/Products.html?category=ayurvedic" class="hover:underline">Ayurvedic Products</a></li>
+          <li><a href="../products/Products.html?category=personal-care" class="hover:underline">Cosmetics &amp; Personal Care</a></li>
+          <li><a href="../products/Products.html?category=health" class="hover:underline">Health &amp; Wellness</a></li>
+          <li><a href="../products/Products.html?category=beverages" class="hover:underline">Beverages</a></li>
+          <li><a href="../products/Products.html?category=home-care" class="hover:underline">Home Care &amp; Daily Essentials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-headline text-title-md text-light-on-primary mb-3">Contact Information</h3>
+        <ul class="flex flex-col gap-2.5 font-body text-body-sm">
+          <li class="flex items-start gap-2">
+            <span class="material-symbols-outlined text-body-lg shrink-0" aria-hidden="true">location_on</span>
+            <span>Plot 42, Wholesale Distribution Estate, Ring Road, Ahmedabad, Gujarat 380001</span>
+          </li>
+          <li class="flex items-center gap-2 tabular-nums">
+            <span class="material-symbols-outlined text-body-lg shrink-0" aria-hidden="true">call</span>
+            <span>+91 98250 12345</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-body-lg shrink-0" aria-hidden="true">mail</span>
+            <span>orders@rjenterprise.in</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md font-body text-body-sm">
+      <p>© 2026 RJ Enterprise. All rights reserved.</p>
+      <p>Patanjali Wholesale &amp; B2B Distribution</p>
+    </div>
+  </footer>
+
+</div>
+<script>
+  (function () {
+    const tabLogin = document.getElementById('tab-login');
+    const tabRegister = document.getElementById('tab-register');
+    const panelLogin = document.getElementById('panel-login');
+    const panelRegister = document.getElementById('panel-register');
+
+    tabLogin.addEventListener('click', function () {
+      panelLogin.classList.remove('hidden');
+      panelRegister.classList.add('hidden');
+      tabLogin.className = 'py-3.5 px-4 font-label text-label-lg text-light-secondary border-b-2 border-light-secondary bg-light-surface';
+      tabRegister.className = 'py-3.5 px-4 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent';
+    });
+
+    tabRegister.addEventListener('click', function () {
+      panelRegister.classList.remove('hidden');
+      panelLogin.classList.add('hidden');
+      tabRegister.className = 'py-3.5 px-4 font-label text-label-lg text-light-secondary border-b-2 border-light-secondary bg-light-surface';
+      tabLogin.className = 'py-3.5 px-4 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent';
+    });
+  })();
+</script>
+
+
+</body></html>

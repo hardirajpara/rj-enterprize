@@ -1,0 +1,681 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RJ Enterprise — Patanjali Wholesale &amp; Distribution</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="99025d4d1c9d79e3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#17365D',
+        'primary-blue': '#24558A',
+        'deep-maroon': '#701F36',
+        'accent-maroon': '#8C3049',
+        'light-grey': '#F5F6F8',
+        'soft-cream': '#FAF8F4',
+        'dark-text': '#252525',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#17365D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#24558A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#701F36',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFECEE',
+        'light-on-secondary-container': '#701F36',
+        'light-tertiary': '#8C3049',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F6F8',
+        'light-on-background': '#252525',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E1E2E4',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF8F4',
+        'light-surface-container': '#F5F6F8',
+        'light-surface-container-high': '#EDEEF0',
+        'light-surface-container-highest': '#E1E2E4',
+        'light-on-surface': '#252525',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#D1D5DB',
+        'light-inverse-surface': '#17365D',
+        'light-inverse-on-surface': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+<div class="min-h-screen flex flex-col">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-deep-navy text-light-on-primary py-2 px-gutter-md lg:px-page-margin">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <p class="font-body text-body-sm text-light-on-primary">B2B Wholesale Supply for Retailers, Supermarkets &amp; Medical Stores</p>
+      <div class="flex items-center gap-gutter-lg">
+        <span class="inline-flex items-center gap-1.5 font-body text-body-sm text-light-on-primary tabular-nums">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">call</span>
+          +91 98250 12345
+        </span>
+        <span class="hidden sm:inline-flex items-center gap-1.5 font-body text-body-sm text-light-on-primary">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+          orders@rjenterprise.in
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="bg-light-surface border-b border-light-outline-variant sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+      <!-- Brand -->
+      <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+        <div class="w-10 h-10 rounded bg-deep-navy flex items-center justify-center text-light-on-primary font-headline text-headline-sm">
+          RJ
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-deep-navy leading-tight">RJ Enterprise</span>
+          <span class="font-label text-label-md text-light-on-surface-variant tracking-wide">Patanjali Wholesale Distribution</span>
+        </div>
+      </a>
+
+      <!-- Search Bar -->
+      <form action="../products/Products.html" method="get" class="flex-1 max-w-md hidden md:flex items-center">
+        <div class="relative w-full flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined text-light-outline absolute left-3 text-title-md">search</span>
+          <input type="search" name="q" placeholder="Search Patanjali products..." class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container pl-10 pr-4 py-2 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:bg-light-surface focus:ring-1 focus:ring-light-primary">
+        </div>
+      </form>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-3">
+        <a href="../retailer-account/RetailerAccount.html" class="inline-flex items-center gap-1.5 px-3 py-2 rounded border border-light-outline-variant bg-light-surface hover:bg-light-surface-container text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">person</span>
+          <span class="hidden sm:inline">My Account</span>
+        </a>
+
+        <a href="../cart-bulk-order/CartBulkOrder.html" aria-label="Shopping Cart with 4 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface hover:bg-light-surface-container text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_cart</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-[20px] h-5 px-1 rounded-full bg-light-secondary text-light-on-secondary">
+            <span data-design-text-token="label-md" class="text-label-md font-label tabular-nums">4</span>
+          </span>
+        </a>
+
+        <a href="../cart-bulk-order/CartBulkOrder.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 bg-light-secondary hover:bg-accent-maroon text-light-on-secondary px-4 py-2.5 rounded font-label transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="text-label-lg font-label">Place Bulk Order</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav aria-label="Primary" class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex items-center gap-gutter-lg overflow-x-auto">
+        <a href="../home/Home.html" class="py-3 font-label text-label-lg text-light-secondary border-b-2 border-light-secondary whitespace-nowrap">Home</a>
+        <a href="../about-us/AboutUs.html" class="py-3 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent whitespace-nowrap transition-colors duration-state-change">About Us</a>
+        <a href="../products/Products.html" class="py-3 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent whitespace-nowrap transition-colors duration-state-change">Products</a>
+        <a href="../home/Home.html#categories" class="py-3 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent whitespace-nowrap transition-colors duration-state-change">Categories</a>
+        <a href="../contact-us/ContactUs.html" class="py-3 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent whitespace-nowrap transition-colors duration-state-change">Contact Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- Hero Section -->
+    <section class="bg-light-surface border-b border-light-outline-variant">
+      <!-- Full-Width Hero Image -->
+      <div class="w-full bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVTpiqcwmaGmGA94CEaqDQgfsKM74RS2qSQSa7H9gJVAJpwKrJM7PmZ7EnnCHMiKO9ZNe3bI49rDwOqmMqmAEIYx3Ut3EUZqR50Wtw_GYNcGpPuW4v4Rrvr3uu-XzCf6d7T0jJXEoYi5cM9UvPxERfbe3lQBDNnCvc3-4c5bCSKPHIlr46v_iUlTOFIrO_ghI4sPh7PL1YhswaFF8gGQhDBuar1UhriI7YSO1VWeDTINeODjGGyGMCSQZkwBvBRJztTEo" alt="Patanjali food, Ayurvedic, and personal care products arranged for wholesale supply" class="w-full h-72 sm:h-96 lg:h-[520px] object-cover" data-stitch-original-src="8af9389afdb22446===../../images/hero_wholesale_patanjali.jpg">
+      </div>
+
+      <!-- Hero Content Below Image -->
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-sm bg-light-secondary-container text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+              <span class="font-label text-label-md">Direct Patanjali Wholesale Supply</span>
+            </div>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-deep-navy text-balance">
+              Your Trusted Wholesale Partner for Patanjali Products
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Bringing quality Patanjali products closer to retailers. Explore our wide product range and order conveniently with RJ Enterprise.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+              <a href="../products/Products.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 bg-light-primary hover:bg-primary-blue text-light-on-primary px-5 py-2.5 rounded font-label transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">Explore Products</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="../cart-bulk-order/CartBulkOrder.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 bg-light-secondary hover:bg-accent-maroon text-light-on-secondary px-4 py-2.5 rounded font-label transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">Place Bulk Order</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 grid grid-cols-3 gap-gutter-md bg-light-surface-container border border-light-outline-variant rounded-md p-6">
+            <div>
+              <p class="font-headline text-headline-md text-deep-navy tabular-nums">350+</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Patanjali SKUs</p>
+            </div>
+            <div>
+              <p class="font-headline text-headline-md text-deep-navy tabular-nums">6</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Core Categories</p>
+            </div>
+            <div>
+              <p class="font-headline text-headline-md text-deep-navy">24–48 hrs</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Order Dispatch</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Business Highlights (4 feature cards) -->
+    <section class="bg-light-background py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex flex-col gap-3 h-full">
+          <div class="w-10 h-10 rounded bg-light-surface-container flex items-center justify-center text-light-primary">
+            <span class="material-symbols-outlined">inventory_2</span>
+          </div>
+          <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Wide Product Range</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Complete Patanjali catalog across food, Ayurvedic, personal care, and home essentials.</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex flex-col gap-3 h-full">
+          <div class="w-10 h-10 rounded bg-light-surface-container flex items-center justify-center text-light-primary">
+            <span class="material-symbols-outlined">local_shipping</span>
+          </div>
+          <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Reliable Wholesale Supply</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Consistent stock availability and timely dispatch for grocery stores and supermarkets.</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex flex-col gap-3 h-full">
+          <div class="w-10 h-10 rounded bg-light-surface-container flex items-center justify-center text-light-secondary">
+            <span class="material-symbols-outlined">fact_check</span>
+          </div>
+          <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Easy Bulk Ordering</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Clear MOQ quantities, wholesale unit pricing, and fast online order submission.</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex flex-col gap-3 h-full">
+          <div class="w-10 h-10 rounded bg-light-surface-container flex items-center justify-center text-light-primary">
+            <span class="material-symbols-outlined">handshake</span>
+          </div>
+          <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Trusted Distribution Partner</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Dedicated retailer support for medical stores, general stores, and regional resellers.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Shop by Categories -->
+    <section id="categories" class="bg-light-surface py-section border-t border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-deep-navy">Shop by Categories</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Browse wholesale Patanjali lines organized for retail shelf replenishment.</p>
+          </div>
+          <a href="../products/Products.html" class="font-label text-label-lg text-light-primary hover:text-light-secondary inline-flex items-center gap-1 transition-colors duration-state-change">
+            View Full Catalog
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <a href="../products/Products.html?category=food" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline-variant hover:border-light-primary rounded-md overflow-hidden flex flex-col h-full transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBurBZJCs_Wcb7NuIjt3wP-aK2jH5r3UzW5h2sFIxcRgUlHh181b76jQQJk2lUfqmcg8O8idD2Yx7eoT_2NKtWI1Nrb3yr7E_boqCsG1M1EaH3U8isLX-v_GcaQD0_aa9benP6hKwCLwKvxMkul9hciNRqYnEuzzZh6S0X88a-S1vfKb_H_egsPvfqonmhO7keCFrtuXIsUt4IuQo43X546xnvNqe3oO5W75BSDlMAHJxkO4zpaf6s82jYD" alt="Patanjali Food and Grocery wholesale products" class="w-full h-48 object-cover border-b border-light-outline-variant" data-stitch-original-src="9490cf43d6529535===../../images/cat_food_grocery.jpg">
+            <div class="p-5 flex flex-col gap-2 flex-1">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Food &amp; Grocery</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant flex-1">Cow&#39;s ghee, honey, whole wheat atta, pulses, cooking oils, and spices.</p>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary inline-flex items-center gap-1 pt-2">
+                Explore Products <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </a>
+
+          <a href="../products/Products.html?category=ayurvedic" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline-variant hover:border-light-primary rounded-md overflow-hidden flex flex-col h-full transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAszI6JgDwzrlc2eP6W3K-fagw4k1ori8gEFmKQHQIhLkKY71zPCWcYofevLMWWNURyCTsYEru8T8gnNtJWlsdEIe7CsuGZbcW6XspU82c1YjDNJGm0o4i86vFGCgPy53g0KNcVX76e39erxq31KI58gStPBPhUGfE6kJ3RgApvB3aHnEWAxlrc5y5gTc8rE8BFjwSt8-nfg7zlQnF3jpQmK5gKDDtfHfyaFhJv9sCkBTvzMPn2At8" alt="Patanjali Ayurvedic Products wholesale range" class="w-full h-48 object-cover border-b border-light-outline-variant" data-stitch-original-src="2aff45072779cf71===../../images/cat_ayurvedic.jpg">
+            <div class="p-5 flex flex-col gap-2 flex-1">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Ayurvedic Products</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant flex-1">Chyawanprash, classical churnas, vatis, and herbal extracts for medical stores.</p>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary inline-flex items-center gap-1 pt-2">
+                Explore Products <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </a>
+
+          <a href="../products/Products.html?category=personal-care" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline-variant hover:border-light-primary rounded-md overflow-hidden flex flex-col h-full transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD54NIQBBSb3fezNpwtNdTvWbgn6BR-Q6bMWzFcuqabUXIZUKYB5O2GinYwwt9Nt2BK69DyTDTHR3fpyfMCG95EJ6yHSeXiftxBkh3t_d5w9cDT5lUQbIBYq6MC3KhTqvAH55Cy-4qMDAyzaEYlXLjdb_zCHyFcs1cnXmvkgOgMw_yCBJayU7hyNgOIdcXpaLeOnqjSSJZhjMIAA458lbuZ7nwhNgpwk9ZrgrohrDPbrhAmNuWXfSeYBkoa" alt="Patanjali Cosmetics and Personal Care products" class="w-full h-48 object-cover border-b border-light-outline-variant" data-stitch-original-src="f5ff391a8e2b3e60===../../images/cat_personal_care.jpg">
+            <div class="p-5 flex flex-col gap-2 flex-1">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Cosmetics &amp; Personal Care</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant flex-1">Dant Kanti toothpaste, aloe vera gel, herbal soaps, shampoos, and face washes.</p>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary inline-flex items-center gap-1 pt-2">
+                Explore Products <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </a>
+
+          <a href="../products/Products.html?category=health" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline-variant hover:border-light-primary rounded-md overflow-hidden flex flex-col h-full transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5Yx-brXEE745HXmUfKRcBqDiHK2F970h5icP9TNvIW7q5k24uTUT2YGciJp7chutbnZICcweSb8MPxE7UCYf8DRxr01h4poGrJmPm_CTHrKhcow9c420yd2HeFfmZs_oyeWgNZZCwJuN-9cttP4CaomX_UlP8ehBHMCY1CnLdcyWjw1zOw7H_dzCPNbrjPTDVlIoSyU4SbmvI2ulxhExb5y7dz3qGgykm0oNBFnZhjCQ3IottNuaq8erD7Os" alt="Patanjali Health and Wellness products" class="w-full h-48 object-cover border-b border-light-outline-variant" data-stitch-original-src="9a3b10e7574c2e93===../../images/cat_health_wellness.jpg">
+            <div class="p-5 flex flex-col gap-2 flex-1">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Health &amp; Wellness</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant flex-1">Amla juice, giloy juice, aloe vera juice, and daily immunity supplements.</p>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary inline-flex items-center gap-1 pt-2">
+                Explore Products <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </a>
+
+          <a href="../products/Products.html?category=beverages" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline-variant hover:border-light-primary rounded-md overflow-hidden flex flex-col h-full transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBazL2vnR1_s9L3JlEEQA4paxXFx4KG62-immMdrP1ReDxaT8baVhr2oBwt-n2KGYiPJYeK1HPlrICtO7yZi15AxCcM506plUQ-L5zPnpJs4ZdDa5TEOMSN-Uzqtj2vc0aSkGr8xHFpRuWrlN-LszLN0ajJ3bkpAZ7vkoWhocVnQ9L7cHqo0tP7PaUD4_bmz9CH-J7NTN5ZlCbmTMLyEoDjBy69ZQ-LrzKzH9ZfMbJcYFJdzEqpoMfc" alt="Patanjali Beverages wholesale range" class="w-full h-48 object-cover border-b border-light-outline-variant" data-stitch-original-src="f6ada954ac0229ac===../../images/cat_beverages.jpg">
+            <div class="p-5 flex flex-col gap-2 flex-1">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Beverages</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant flex-1">Divya Peya herbal tea, badam pak, sharbat, and natural fruit drinks.</p>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary inline-flex items-center gap-1 pt-2">
+                Explore Products <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </a>
+
+          <a href="../products/Products.html?category=home-care" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline-variant hover:border-light-primary rounded-md overflow-hidden flex flex-col h-full transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAa9FimDIJX0jQzUsrNDhdkcqTDJThntYAAHweXjK-ADAPd7xcuKfd_3e5IdDG9vkKPkFbQcuw_ypc1fDnD2dGW9jtWJLT2pZbfuPsWi0Zx0Dd7Ku8zye_E5i_rVUze7_SLkT8Vwd2sMI92wpInsmAa8V7aq-IPHcLqkqeVuc3eKBqTC6btqZwzfIu13I3dYEBifB6zeTG-Itl1g4m_QW1T-WmPcHzcydOrSH5elZ1sS7C32xKWuCDs" alt="Patanjali Home Care and Daily Essentials" class="w-full h-48 object-cover border-b border-light-outline-variant" data-stitch-original-src="05ae9c44ae29692b===../../images/cat_home_care.jpg">
+            <div class="p-5 flex flex-col gap-2 flex-1">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Home Care &amp; Daily Essentials</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant flex-1">Herbal dishwash bars and gels, laundry detergents, and floor cleaners.</p>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary inline-flex items-center gap-1 pt-2">
+                Explore Products <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="bg-light-background py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-deep-navy">Featured Wholesale Products</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">High-demand Patanjali SKUs with transparent wholesale pricing and MOQ.</p>
+          </div>
+          <a href="../products/Products.html" class="font-label text-label-lg text-light-primary hover:text-light-secondary inline-flex items-center gap-1 transition-colors duration-state-change">
+            Browse All Products
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Product 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+            <a href="../product-details/ProductDetails.html" class="bg-light-surface-container-low h-52 flex items-center justify-center border-b border-light-outline-variant overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBRM-s8zdFS_Cr3jkrR6a0NlWv3K-DIhnLPVcLBfl0p26SeDSiz_dNbxLXIDvoeck6WCz4ntOCOBxx0B6cgbC1gZ_7-Ynw-IHbVR1CPC83lo8dhVSxmzb-vRdVOlG1eiBbygZZHv98O7LR6AAItKvg-pBw1s4yS4R3athBRz8-a7JTw3_8u56TR7BvqrVD8HQlYrgAqKcNtomp8XSNbJr_7oBrySY5jV88HbxEUT8xuIftQcuRON50" alt="Patanjali Cow&#39;s Ghee 1 Litre" class="w-full h-full object-cover" data-stitch-original-src="95b05c756f7543f5===../../images/prod_cow_ghee.jpg">
+            </a>
+            <div class="p-4 flex flex-col gap-2 flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Food &amp; Grocery</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-success-container bg-success-container px-2 py-0.5 rounded-sm">In Stock</span>
+              </div>
+              <a href="../product-details/ProductDetails.html" class="font-headline text-title-md text-light-on-surface hover:text-light-primary">Patanjali Cow&#39;s Ghee</a>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pack Size: 1 Litre Jar</p>
+              <div class="pt-2 border-t border-light-outline-variant flex items-baseline justify-between gap-2 mt-auto">
+                <div>
+                  <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface tabular-nums">₹545</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">/ unit</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-2 py-0.5 rounded-sm tabular-nums">MOQ: 12</span>
+              </div>
+            </div>
+            <footer class="p-4 pt-0">
+              <a href="../cart-bulk-order/CartBulkOrder.html" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary hover:bg-primary-blue text-light-on-primary px-4 py-2 rounded font-label transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">Add to Cart</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Product 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+            <a href="../product-details/ProductDetails.html" class="bg-light-surface-container-low h-52 flex items-center justify-center border-b border-light-outline-variant overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUGJ3Ohl1btw8hDQyHStmv-BzZ-ZQMw-ofUh8ybyf1UYU0Wem6jE0RO7ty44i5Tbi7rQoj8JzFRiRDqABpRzISKYoFW204YLu0pvU3JswnpQONR_isSgb1awRMGxIBJlinMQIOCV93Gmb9hZ5UuiA1pX1W0DmleyTKk87d4IwMt7gYAftrDIHtFiXtfWzCvE4pBkA9GmNHSMbz-BqUsTlgBEVebVpmEEXYqU6GGhquz1yxcgHipQZ3IhI" alt="Patanjali Dant Kanti Natural Toothpaste 200g" class="w-full h-full object-cover" data-stitch-original-src="e7ca283e6a65c747===../../images/prod_dant_kanti.jpg">
+            </a>
+            <div class="p-4 flex flex-col gap-2 flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Personal Care</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-success-container bg-success-container px-2 py-0.5 rounded-sm">In Stock</span>
+              </div>
+              <a href="../product-details/ProductDetails.html" class="font-headline text-title-md text-light-on-surface hover:text-light-primary">Dant Kanti Natural Toothpaste</a>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pack Size: 200 g Tube</p>
+              <div class="pt-2 border-t border-light-outline-variant flex items-baseline justify-between gap-2 mt-auto">
+                <div>
+                  <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface tabular-nums">₹86</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">/ unit</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-2 py-0.5 rounded-sm tabular-nums">MOQ: 24</span>
+              </div>
+            </div>
+            <footer class="p-4 pt-0">
+              <a href="../cart-bulk-order/CartBulkOrder.html" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary hover:bg-primary-blue text-light-on-primary px-4 py-2 rounded font-label transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">Add to Cart</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Product 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+            <a href="../product-details/ProductDetails.html" class="bg-light-surface-container-low h-52 flex items-center justify-center border-b border-light-outline-variant overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBp8m8Jryz8WVo91KlwFw8NQ_xobpUxukDvWVEWAxBagX4kRV4ADUKmTHG6AJbxY67Sgblh7SFpLtNUW_vA-TyFGvSNyE-CfeMvS9Ri9eEL3tkBd-XtnwUrWDgfYpNDTU_wk1nTrA7OMzR-BJvPpbb_Ihu7k0-Q93R9LTR17NI6XkoKJ7RLpUvGI0anmxy9DuELmmoLEKNP3yc-M05P-0GQgmq9ifgxUnS9N3UQRK9xZmOr-ybYGqxHKNeHZQ" alt="Patanjali Special Chyawanprash 1kg" class="w-full h-full object-cover" data-stitch-original-src="baa19593cf67b609===../../images/prod_chyawanprash.jpg">
+            </a>
+            <div class="p-4 flex flex-col gap-2 flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Ayurvedic</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-success-container bg-success-container px-2 py-0.5 rounded-sm">In Stock</span>
+              </div>
+              <a href="../product-details/ProductDetails.html" class="font-headline text-title-md text-light-on-surface hover:text-light-primary">Patanjali Special Chyawanprash</a>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pack Size: 1 kg Jar</p>
+              <div class="pt-2 border-t border-light-outline-variant flex items-baseline justify-between gap-2 mt-auto">
+                <div>
+                  <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface tabular-nums">₹285</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">/ unit</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-2 py-0.5 rounded-sm tabular-nums">MOQ: 12</span>
+              </div>
+            </div>
+            <footer class="p-4 pt-0">
+              <a href="../cart-bulk-order/CartBulkOrder.html" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary hover:bg-primary-blue text-light-on-primary px-4 py-2 rounded font-label transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">Add to Cart</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Product 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+            <a href="../product-details/ProductDetails.html" class="bg-light-surface-container-low h-52 flex items-center justify-center border-b border-light-outline-variant overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2kMuvKPdHFQmBVG-bAsDHPagDv1TQMj0GycSIxARIBQ4Qk8Zsa4oCt9xKksR9jUaHesraloU9erIVZgBKWL9apMAa3vIm9GqAN3hMMpQrdSBhnQZsu0nxWKaiFclvw5obGpd5l4TooygsGrRKVQpprcniCcqo1erc3Om573CBHSecdNBB2QostQaP4F0Gvu59E4807qvS6EjNSwFg54p_RWXMyywWSoRaTiZzg1V3nuItqrSxl8SXKko" alt="Patanjali Amla Juice 1 Litre" class="w-full h-full object-cover" data-stitch-original-src="e527af301ba43a9e===../../images/prod_amla_juice.jpg">
+            </a>
+            <div class="p-4 flex flex-col gap-2 flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Health &amp; Wellness</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-success-container bg-success-container px-2 py-0.5 rounded-sm">In Stock</span>
+              </div>
+              <a href="../product-details/ProductDetails.html" class="font-headline text-title-md text-light-on-surface hover:text-light-primary">Patanjali Pure Amla Juice</a>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pack Size: 1 Litre Bottle</p>
+              <div class="pt-2 border-t border-light-outline-variant flex items-baseline justify-between gap-2 mt-auto">
+                <div>
+                  <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface tabular-nums">₹115</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">/ unit</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-2 py-0.5 rounded-sm tabular-nums">MOQ: 12</span>
+              </div>
+            </div>
+            <footer class="p-4 pt-0">
+              <a href="../cart-bulk-order/CartBulkOrder.html" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary hover:bg-primary-blue text-light-on-primary px-4 py-2 rounded font-label transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">Add to Cart</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose RJ Enterprise -->
+    <section class="bg-soft-cream py-section border-t border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-5">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-deep-navy text-balance">Why Choose RJ Enterprise?</h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant mt-3 text-pretty">
+            Built specifically for retail store owners, supermarket buyers, and Ayurvedic medical outlets seeking dependable wholesale fulfillment.
+          </p>
+          <div class="mt-6 rounded-md overflow-hidden border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvHxHn85jPrKbXaDqeMj7wfoKJwVvmVAxNX0OV6-8TD_tlpBCUVLCJbEFoV26w_JBuXMqt1jvwngMKK9k7pR-UTda8Ld7gLzTx792QzLkasZ25wqnWFc37HZj7FblFlK650GQtzZ7oX62goitplBfbf2wvvoGZ04HhYW65Nb1pOD8C6s_vb9riAv2T_h7oHyaEXithlcs5ETq_F-a1R4dTerpPMyJZq8VZ70VKZ3an-uI67zcGeaOZyfPi5sU9m5A" alt="RJ Enterprise wholesale distribution warehouse" class="w-full h-56 object-cover" data-stitch-original-src="6a8db50b4cada07b===../../images/warehouse_distribution.jpg">
+          </div>
+        </div>
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex items-start gap-3">
+            <span class="material-symbols-outlined text-light-secondary mt-0.5" aria-hidden="true">check_circle</span>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface">Wide Range of Patanjali Products</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Stock all fast-moving grocery, Ayurvedic, and personal care lines from one distributor.</p>
+            </div>
+          </div>
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex items-start gap-3">
+            <span class="material-symbols-outlined text-light-secondary mt-0.5" aria-hidden="true">check_circle</span>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface">Convenient Wholesale Ordering</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Browse pack sizes, check MOQ requirements, and submit bulk orders in minutes.</p>
+            </div>
+          </div>
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex items-start gap-3">
+            <span class="material-symbols-outlined text-light-secondary mt-0.5" aria-hidden="true">check_circle</span>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface">Reliable Product Supply</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Consistent inventory levels and direct sourcing to keep your shelves stocked.</p>
+            </div>
+          </div>
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex items-start gap-3">
+            <span class="material-symbols-outlined text-light-secondary mt-0.5" aria-hidden="true">check_circle</span>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface">Retailer-Focused Service</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Dedicated coordination via phone and WhatsApp for every wholesale enquiry.</p>
+            </div>
+          </div>
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex items-start gap-3 sm:col-span-2">
+            <span class="material-symbols-outlined text-light-secondary mt-0.5" aria-hidden="true">check_circle</span>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface">Easy Order Management</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Clear reference numbers, GST billing support, and repeat-order convenience for registered retailers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wholesale Ordering Process (4-step horizontal layout) -->
+    <section class="bg-light-surface py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin">
+        <div class="text-center max-w-2xl mx-auto mb-gutter-xl">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-deep-navy">Wholesale Ordering Process</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-2">Four straightforward steps from product selection to store delivery.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <div class="bg-light-surface-container border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="w-8 h-8 rounded bg-deep-navy text-light-on-primary font-headline text-title-md flex items-center justify-center tabular-nums">1</span>
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">search</span>
+            </div>
+            <h3 class="font-headline text-title-md text-light-on-surface">Browse Products</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Explore categories, pack sizes, and wholesale pricing across our Patanjali catalog.</p>
+          </div>
+
+          <div class="bg-light-surface-container border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="w-8 h-8 rounded bg-deep-navy text-light-on-primary font-headline text-title-md flex items-center justify-center tabular-nums">2</span>
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">add_shopping_cart</span>
+            </div>
+            <h3 class="font-headline text-title-md text-light-on-surface">Add Products to Cart</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Select bulk quantities meeting the minimum order quantity for each item.</p>
+          </div>
+
+          <div class="bg-light-surface-container border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="w-8 h-8 rounded bg-deep-navy text-light-on-primary font-headline text-title-md flex items-center justify-center tabular-nums">3</span>
+              <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">assignment_turned_in</span>
+            </div>
+            <h3 class="font-headline text-title-md text-light-on-surface">Submit Your Wholesale Order</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Enter your shop details and delivery address to submit your wholesale request.</p>
+          </div>
+
+          <div class="bg-light-surface-container border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="w-8 h-8 rounded bg-deep-maroon text-light-on-secondary font-headline text-title-md flex items-center justify-center tabular-nums">4</span>
+              <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">local_shipping</span>
+            </div>
+            <h3 class="font-headline text-title-md text-light-on-surface">Get Order Confirmation and Delivery</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Receive an order reference number and timely dispatch from our warehouse.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call-to-Action Banner -->
+    <section class="bg-primary-blue text-light-on-primary py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-md text-light-on-primary">Looking for a Reliable Wholesale Partner?</h2>
+          <p class="font-body text-body-lg text-light-on-primary mt-1">Connect with RJ Enterprise and simplify your Patanjali product purchasing.</p>
+        </div>
+        <a href="../contact-us/ContactUs.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="shrink-0 inline-flex items-center justify-center gap-2 bg-light-secondary hover:bg-accent-maroon text-light-on-secondary px-4 py-2.5 rounded font-label transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="text-label-lg font-label">Contact Our Team</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-deep-navy text-light-on-primary pt-section pb-gutter-xl">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-primary-blue">
+      <div class="flex flex-col gap-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded bg-light-surface text-deep-navy flex items-center justify-center font-headline text-title-md">RJ</div>
+          <span class="font-headline text-headline-sm text-light-on-primary">RJ Enterprise</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-primary">
+          Wholesale distribution partner supplying authentic Patanjali products to grocery stores, supermarkets, medical stores, and local retailers.
+        </p>
+        <a href="../contact-us/ContactUs.html" class="self-start inline-flex items-center gap-2 bg-light-secondary hover:bg-accent-maroon text-light-on-secondary px-4 py-2 rounded font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat</span>
+          WhatsApp Contact
+        </a>
+      </div>
+
+      <div>
+        <h3 class="font-headline text-title-md text-light-on-primary mb-3">Quick Links</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-sm">
+          <li><a href="../home/Home.html" class="hover:underline">Home</a></li>
+          <li><a href="../about-us/AboutUs.html" class="hover:underline">About Us</a></li>
+          <li><a href="../products/Products.html" class="hover:underline">Products Catalog</a></li>
+          <li><a href="../cart-bulk-order/CartBulkOrder.html" class="hover:underline">Shopping Cart &amp; Bulk Order</a></li>
+          <li><a href="../retailer-account/RetailerAccount.html" class="hover:underline">Retailer Account</a></li>
+          <li><a href="../contact-us/ContactUs.html" class="hover:underline">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-headline text-title-md text-light-on-primary mb-3">Product Categories</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-sm">
+          <li><a href="../products/Products.html?category=food" class="hover:underline">Food &amp; Grocery</a></li>
+          <li><a href="../products/Products.html?category=ayurvedic" class="hover:underline">Ayurvedic Products</a></li>
+          <li><a href="../products/Products.html?category=personal-care" class="hover:underline">Cosmetics &amp; Personal Care</a></li>
+          <li><a href="../products/Products.html?category=health" class="hover:underline">Health &amp; Wellness</a></li>
+          <li><a href="../products/Products.html?category=beverages" class="hover:underline">Beverages</a></li>
+          <li><a href="../products/Products.html?category=home-care" class="hover:underline">Home Care &amp; Daily Essentials</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-headline text-title-md text-light-on-primary mb-3">Contact Information</h3>
+        <ul class="flex flex-col gap-2.5 font-body text-body-sm">
+          <li class="flex items-start gap-2">
+            <span class="material-symbols-outlined text-body-lg shrink-0" aria-hidden="true">location_on</span>
+            <span>Plot 42, Wholesale Distribution Estate, Ring Road, Ahmedabad, Gujarat 380001</span>
+          </li>
+          <li class="flex items-center gap-2 tabular-nums">
+            <span class="material-symbols-outlined text-body-lg shrink-0" aria-hidden="true">call</span>
+            <span>+91 98250 12345</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-body-lg shrink-0" aria-hidden="true">mail</span>
+            <span>orders@rjenterprise.in</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md font-body text-body-sm">
+      <p>© 2026 RJ Enterprise. All rights reserved.</p>
+      <p>Patanjali Wholesale &amp; B2B Distribution</p>
+    </div>
+  </footer>
+
+</div>
+
+
+</body></html>
